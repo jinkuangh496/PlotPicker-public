@@ -1,12 +1,12 @@
-# PlotPicker
+# PlotPicker 0.2.0
 
 **从曲线图和散点图读取坐标，复核后导出 Excel、TXT 或 DAT。** 支持 Windows x64。
 
-[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载安装](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
+[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.2.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
 
-**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). Keep the original Chinese button labels at hand. Install the [GitHub release](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.1.0) and use **帮助 → 关于 PlotPicker** to update to 0.2.0.
+**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). Keep the original Chinese button labels at hand. [Download PlotPicker 0.2.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
 
-**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。画面と照合できるように中国語のボタン名を残しています。[GitHub 配布版](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.1.0)のインストール後、**帮助 → 关于 PlotPicker** から 0.2.0 に更新してください。
+**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。画面と照合できるように中国語のボタン名を残しています。[PlotPicker 0.2.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
 
 ## 按你的任务选择入口
 
@@ -25,7 +25,7 @@
 
 ## 下载、安装和升级
 
-**GitHub 现有安装包为 [0.1.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.1.0)，本页和三份手册介绍 0.2.0。** 已安装的用户直接使用“帮助 → 关于 PlotPicker”检查更新。第一次安装可先下载下表中的 0.1.0，核对摘要并安装，再按下文升级。
+**[查看 PlotPicker 0.2.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0)**
 
 适用于 **Windows x64**。下列两个附件任选一个即可，安装时无需联网、另装 Python 或下载组件。
 
@@ -36,26 +36,32 @@
 
 | 下载 | 字节数 | SHA-256 |
 | --- | ---: | --- |
-| [PlotPicker-0.1.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.1.0/PlotPicker-0.1.0-Full-x64.zip) | 86288117 | `78affa3fa78224ffb5f39cb0a45b48ef2fad46cf797c2c48bcc587c3d216ca29` |
-| [PlotPicker-0.1.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.1.0/PlotPicker-0.1.0-Setup-x64.exe) | 86286389 | `0a8256ae8baf4f9bc5b82e9a104a3266a49f692ce8e0240257427fa9d91c8448` |
+| [PlotPicker-0.2.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.2.0/PlotPicker-0.2.0-Full-x64.zip) | 86322800 | `b101268cafc4db1d424d759a56f4f4046f09f5dbc14822eb03d0c6ee4e1a9f41` |
+| [PlotPicker-0.2.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.2.0/PlotPicker-0.2.0-Setup-x64.exe) | 86321126 | `fc360566bcaa1c2a836d7c06ec1c4092bc447765a14c7b2476a4fd532e16a60c` |
+
+## 0.2.0 更新内容
+
+- **一键识图导出** 直接读取已导入的当前原图。未导入图片时先弹出选图框，取消后不生成文件。
+- **Excel 自动打开** 保存成功后使用默认表格程序打开工作簿。要导出手工修订的点，请确认结果后按 Ctrl+E。
+- **智能助手** 按服务记住模型设置，密钥在本机加密保存。DeepSeek 默认上下文为 1M，可调整长度并填写补充背景。
+- **外部接入** 可从工作台复制 WorkBuddy、MCP 和命令行配置。安装时默认创建桌面快捷方式，可取消勾选。
 
 ## 核对文件
 
 在下载目录打开 PowerShell，根据实际下载的文件运行对应命令。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.1.0-Full-x64.zip
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.1.0-Setup-x64.exe
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.2.0-Full-x64.zip
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.2.0-Setup-x64.exe
 ~~~
 
 比对上表中的完整摘要，大小写不影响结果。若不一致，请停止安装并重新下载。安装程序未附 Windows Authenticode 数字签名。软件内的更新清单使用独立的 Ed25519 签名。
 
-## 升级到 0.2.0
+## 安装或升级到 0.2.0
 
-1. 双击已核验的安装器，按向导为当前用户安装。已安装 0.1.0 的用户可以直接打开软件。
-2. 等待启动后的自动检查，或点击“帮助 → 关于 PlotPicker”，选择“是”。看到 0.2.0 后核对版本、更新说明和大小，确认下载。
-3. 先保存项目和未确认的待核稿。程序校验下载文件后会再次询问是否退出并安装。选择“否”可以继续工作。选择“是”后按安装向导操作，保留原安装位置。0.2.0 默认创建桌面快捷方式，可取消勾选。
-4. 重启后在“帮助 → 关于 PlotPicker”确认版本。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
+1. 保存项目和待核稿，退出正在运行的 PlotPicker。首次安装直接运行已核验的 EXE，覆盖升级请保留原安装目录。桌面快捷方式默认勾选，可取消。
+2. 已安装旧版也可以在“帮助 → 关于 PlotPicker”检查更新。核对版本和文件大小后确认下载。程序校验通过后会再次询问是否退出并安装。选择“否”可继续工作。
+3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.2.0。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
 
 安装版启动约 4 秒后在后台检查更新。离线仍可用本机取数功能。下载或校验失败时请保留旧版并稍后重试。
 
@@ -118,4 +124,4 @@ Get-ChildItem -LiteralPath $out
 
 对照原图抽查每组首点、末点、峰值和交叉处。检查左右轴、对数刻度、负号和单位，保留无法确认的位置。图上读数受分辨率和印刷线宽影响。更多示例见[坐标练习](docs/guide-zh-CN.md#scales)、[预测线取样](docs/guide-zh-CN.md#sample)、[配读与回折](docs/guide-zh-CN.md#pair)和[常见问题](docs/guide-zh-CN.md#faq)。
 
-由 [jinkuangh496](https://github.com/jinkuangh496) 发布。第三方组件的署名和许可见安装目录中的 `resources/third-party/THIRD-PARTY-NOTICES.txt`。详情见 [公开声明](https://github.com/jinkuangh496/PlotPicker-public/blob/v0.1.0/NOTICE.md)。
+由 [jinkuangh496](https://github.com/jinkuangh496) 发布。第三方组件的署名和许可见安装目录中的 `resources/third-party/THIRD-PARTY-NOTICES.txt`。详情见 [公开声明](https://github.com/jinkuangh496/PlotPicker-public/blob/main/NOTICE.md)。
