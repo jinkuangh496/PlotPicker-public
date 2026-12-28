@@ -1,21 +1,25 @@
-# PlotPicker 0.2.0
+# PlotPicker 0.3.0
 
-**从曲线图和散点图读取坐标，复核后导出 Excel、TXT 或 DAT。** 支持 Windows x64。
+**从图片和文档中的图表读取数据，在 Excel 对照原图和复原图。** 已确认的点线数据还可导出为 TXT 或 DAT。 支持 Windows x64。
 
-[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.2.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
+[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.3.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
 
-**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). Keep the original Chinese button labels at hand. [Download PlotPicker 0.2.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
+**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). See [heatmaps and Python](docs/guide-en.md#redraw) for a worked example. [Download PlotPicker 0.3.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
 
-**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。画面と照合できるように中国語のボタン名を残しています。[PlotPicker 0.2.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
+**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。[ヒートマップの再現と Python](docs/guide-ja.md#redraw) もご覧ください。[PlotPicker 0.3.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
 
 ## 按你的任务选择入口
 
 | 我想做什么 | 从哪里开始 | 如何判断成功 |
 | --- | --- | --- |
 | 一张图直接出表 | Ctrl+I 导入 → [一键识图导出](docs/guide-zh-CN.md#guide) | 工作簿自动打开，先看“识图摘要”和各页“读数” |
+| 复制同工况的 X、Y | [设置 → Excel 导出列](docs/guide-zh-CN.md#export) | “读数 1”每个系列独占一对坐标列，按需增加像素、方法和提示 |
+| 读柱形图和混合图 | [按类别核对柱端和折线](docs/guide-zh-CN.md#bars) | 逐项检查图上标注、读数空格及百分比右轴 |
+| 查看色场或重画热图 | [设置 → Excel 特殊图形复原](docs/guide-zh-CN.md#redraw) | 切换高清图片或单元格像素，复制“Python 复原 1”中的脚本 |
+| 按公共 q 读出三个量 | [双图配读](docs/guide-zh-CN.md#pair) | 从“三列配读”复制 εₐ、q、p，检查分支和缺值 |
 | 读取几个准确的点 | [框选和标定](docs/guide-zh-CN.md#axes) → 手动取点 | 用没参与标定的刻度验证，再查原始像素和 X、Y |
 | 读出多组点线 | 自动读轴 → [核对图例](docs/guide-zh-CN.md#legend) → 自动识别 → [复核](docs/guide-zh-CN.md#repair) | 对照交叉、峰谷和端点，确认结果后保存 |
-| 从 PDF、Word、WPS 取图 | 智能助手 → [批量取图](docs/guide-zh-CN.md#document-batch) | 检查清单，每张成功的图有工作簿和可再次打开的待核稿 |
+| 从 PDF、Word、WPS 取图 | 智能助手 → [批量取图](docs/guide-zh-CN.md#document-batch) | 逐图检查工作簿，有点线工程的图可用 Ctrl+O 重开待核稿 |
 | 比较试验与预测 | [同 X 比 Y、同 Y 比 X](docs/guide-zh-CN.md#compare) | 核对来源节点、分支和差值方向。空白表示需要检查 |
 | 双轴、多子图或回折曲线 | [整图检查](docs/guide-zh-CN.md#whole) → [双图配读](docs/guide-zh-CN.md#multi) | 分开看左右轴和单位，检查重合段及多解 |
 | 下次继续或交给同事 | [工程库与工作文件](docs/guide-zh-CN.md#library) | Ctrl+O 重开文件，确认原图、系列、点和分段可恢复 |
@@ -25,7 +29,7 @@
 
 ## 下载、安装和升级
 
-**[查看 PlotPicker 0.2.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.2.0)**
+**[查看 PlotPicker 0.3.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0)**
 
 适用于 **Windows x64**。下列两个附件任选一个即可，安装时无需联网、另装 Python 或下载组件。
 
@@ -36,32 +40,32 @@
 
 | 下载 | 字节数 | SHA-256 |
 | --- | ---: | --- |
-| [PlotPicker-0.2.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.2.0/PlotPicker-0.2.0-Full-x64.zip) | 86322800 | `b101268cafc4db1d424d759a56f4f4046f09f5dbc14822eb03d0c6ee4e1a9f41` |
-| [PlotPicker-0.2.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.2.0/PlotPicker-0.2.0-Setup-x64.exe) | 86321126 | `fc360566bcaa1c2a836d7c06ec1c4092bc447765a14c7b2476a4fd532e16a60c` |
+| [PlotPicker-0.3.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.3.0/PlotPicker-0.3.0-Full-x64.zip) | 87569766 | `536dc09056e5fc6f2f70d5a6662f10dec654d48fc40ed753c9d68c2bce6dad2e` |
+| [PlotPicker-0.3.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.3.0/PlotPicker-0.3.0-Setup-x64.exe) | 87567892 | `0b9a730d6a15acf5fc5ca5902fb0a1450af77418312208ab9af4791d24476c76` |
 
-## 0.2.0 更新内容
+## 0.3.0 更新内容
 
-- **一键识图导出** 直接读取已导入的当前原图。未导入图片时先弹出选图框，取消后不生成文件。
-- **Excel 自动打开** 保存成功后使用默认表格程序打开工作簿。要导出手工修订的点，请确认结果后按 Ctrl+E。
-- **智能助手** 按服务记住模型设置，密钥在本机加密保存。DeepSeek 默认上下文为 1M，可调整长度并填写补充背景。
-- **外部接入** 可从工作台复制 WorkBuddy、MCP 和命令行配置。安装时默认创建桌面快捷方式，可取消勾选。
+- **按工况整理读数**　每个子图单独一页，同一工况的试验和预测坐标并排。像素位置、取数方法和复核提示可分别添加。双图配读结果可直接复制 εₐ、q、p 三列。
+- **复原更多图形**　柱图、气泡图、区间和统计图等按图形组织字段。Excel 可直接绘制的图形保留可编辑图表。矩阵热图和二维色场默认显示高清图片，改值时需要颜色联动可切换为单元格像素。
+- **复制绘图代码**　特殊图形可在“Python 复原 1”等独立工作表复制含数据的脚本。查看工作簿无需启用宏或安装 Python。
+- **编辑与对照**　支持补点、擦除、沿笔画重排、固定放大镜和跨子图显示全部曲线。可一次复制当前系列坐标或当前子图中所有系列的明细。
 
 ## 核对文件
 
 在下载目录打开 PowerShell，根据实际下载的文件运行对应命令。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.2.0-Full-x64.zip
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.2.0-Setup-x64.exe
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.3.0-Full-x64.zip
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.3.0-Setup-x64.exe
 ~~~
 
 比对上表中的完整摘要，大小写不影响结果。若不一致，请停止安装并重新下载。安装程序未附 Windows Authenticode 数字签名。软件内的更新清单使用独立的 Ed25519 签名。
 
-## 安装或升级到 0.2.0
+## 安装或升级到 0.3.0
 
 1. 保存项目和待核稿，退出正在运行的 PlotPicker。首次安装直接运行已核验的 EXE，覆盖升级请保留原安装目录。桌面快捷方式默认勾选，可取消。
 2. 已安装旧版也可以在“帮助 → 关于 PlotPicker”检查更新。核对版本和文件大小后确认下载。程序校验通过后会再次询问是否退出并安装。选择“否”可继续工作。
-3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.2.0。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
+3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.3.0。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
 
 安装版启动约 4 秒后在后台检查更新。离线仍可用本机取数功能。下载或校验失败时请保留旧版并稍后重试。
 
@@ -69,7 +73,7 @@ Get-FileHash -Algorithm SHA256 .\PlotPicker-0.2.0-Setup-x64.exe
 
 **按原图快速出表**　按 Ctrl+I 导入图片，点击绿色的“一键识图导出”。有当前图片时直接识别。若只保留启动时未操作的默认 05a，或已关闭项目，会先弹出选图框。取消选图没有输出。识别在本机执行，无需模型密钥。
 
-工作簿通常保存在原图或项目旁边。粘贴的图片、主动载入的示例等没有原文件路径时，查看用户目录下的 `Documents\PlotPicker`。用原尺寸 C14 测试得到 **8 个系列、339 个点、42 处待核提示**。图片裁剪或压缩后结果可能不同。请按“识图摘要”核对图框、疑点和缺失页。
+工作簿通常保存在原图或项目旁边。粘贴的图片、主动载入的示例等没有原文件路径时，查看用户目录下的 `Documents\PlotPicker`。用原尺寸 C14 测试得到 **4 个工况、8 个系列、339 个点**。图片裁剪或压缩后结果可能不同。请按“识图摘要”核对图框、疑点和缺失页。
 
 **保留手动修正**　确认初稿并应用修改后按 Ctrl+S 保存项目，再按 Ctrl+E 导出已核对的点。一键识图每次都从当前原图重新读取。它会保留你的编辑，但不会把这些编辑合进一键生成的表格。
 
@@ -81,14 +85,22 @@ Get-FileHash -Algorithm SHA256 .\PlotPicker-0.2.0-Setup-x64.exe
 2. 在“标定”页保留原图像素框，横轴 εₐ 设为线性、左 0 右 12、单位 %。纵轴 q 设为线性、下 0 上 150、单位 kPa。
 3. 点击“手动取点”，把鼠标悬停在图框中心。底部应约为 X=6、Y=75。若方向不符，先检查 Y1 和 Y2。
 4. 选择“VC 试验”，放大到横轴 6 略右，点空心红圈中心。应接近 **6.2%、135 kPa**。若 Y 接近 132，可能点中了下方实线，按 Ctrl+Z 重试。
-5. Ctrl+S 保存为 `练习.plotpicker`，Ctrl+E 导出为 `练习.xlsx`。工作簿打开后查看“试验数据”的 **E5 和 F5**，应接近 **6.2 和 135**。百分数沿用图面数值。
+5. Ctrl+S 保存为 `练习.plotpicker`，Ctrl+E 导出为 `练习.xlsx`。保持默认导出列，工作簿打开后查看“读数 1”中“VC · 试验”的 **A3 和 B3**，应接近 **6.2 和 135**。百分数沿用图面数值。
+
+## 从复原图回到数据
+
+1. 导入一张矩阵热图或带色标的二维色场，点“一键识图导出”。在“读数 1”查看第一列和第二行的坐标或类别，B3 是第一个值。在“重绘图表”对照色阶、行剖面和“导入原图”。
+2. **高清图片** 保存导出时的读数效果。若希望改值后颜色立即变化，在“设置 → Excel 特殊图形复原”改选 **单元格像素** 后重新导出。两种方式保留相同读数。
+3. 需要独立绘图时，点击图上方的 **Python 1**，复制“Python 复原 1”中 A 列的完整代码。脚本带有导出时的数据，可在配有 NumPy 和 Matplotlib 的 Python 3 环境运行。见[操作步骤和常见问题](docs/guide-zh-CN.md#redraw)。
+
+工作簿包含导入的整张图片。分享文件或脚本前，请先确认其中的图像和读数可以对外提供。
 
 ## 怎样选文件格式
 
 | 格式 | 适用场景 | 核对方法 |
 | --- | --- | --- |
 | .plotpicker / .plotdraft | 继续编辑或稍后复核 | Ctrl+O 打开，检查标定、系列和原图 |
-| .xlsx | 图表、物理坐标、原图像素和复核记录 | 普通导出的试验、预测数据在第 4 行显示列名，第 5 行起为数据 |
+| .xlsx | 图表、物理坐标、导入原图及复核记录 | “读数 1”等工作表第 1 行是分组，第 2 行是字段和单位，第 3 行起为数据 |
 | .txt | 保留列名和工况，筛选多系列明细 | UTF-8、制表符分列，名称按文本导入 |
 | .dat | 绘图软件读取两列数值 | 跳过 # 注释，用空行区分连续段 |
 
