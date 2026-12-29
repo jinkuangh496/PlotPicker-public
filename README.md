@@ -2,11 +2,25 @@
 
 **从图片和文档中的图表读取数据，在 Excel 对照原图和复原图。** 已确认的点线数据还可导出为 TXT 或 DAT。 支持 Windows x64。
 
-[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.5.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
+[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.5.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [视频教程（60 集）](#video-tutorials) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
 
 **English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). See [heatmaps and Python](docs/guide-en.md#redraw) for a worked example. [Download PlotPicker 0.5.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
 
 **日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。[ヒートマップの再現と Python](docs/guide-ja.md#redraw) もご覧ください。[PlotPicker 0.5.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
+
+<a name="video-tutorials"></a>
+## 一分钟学取数 · 60 集视频教程
+
+**[下载 60 集离线合集（359 MiB）](https://github.com/jinkuangh496/PlotPicker-public/releases/download/tutorials-001-060/PlotPicker-001-060.zip)** · [单独下载练习文件（2 MiB）](https://github.com/jinkuangh496/PlotPicker-public/releases/download/tutorials-001-060/PlotPicker-Practice-001-060.zip) · [分集目录与 SHA-256 校验值](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/tutorials-001-060)
+
+每集约 1 分钟，普通话讲解，1080p 画面配中英文字幕和鼠标点击提示。合集内含练习文件、离线播放器和独立字幕。**完整解压后打开 `lessons.html`**，可搜索集号或主题，点击讲解文字跳到对应操作。
+
+- **第一次使用**　目录默认显示 45 集新课。切换到「全部 60 集」，从 PP-001 开始。解压 `取数练习-0.5.0.zip`，打开 `01-002.png`，试着读出 12 个点并核对最低点。
+- **处理 PDF**　单页矢量图用 `Ctrl+Alt+I` 原样导入。提取整份文档看 PP-009，指定页码或手动补框看 PP-010、011。
+- **复核和导出**　手工标定与编辑看 PP-013 至 032，导出已有点位看 PP-038，预测曲线取样看 PP-042 至 046，识别表编辑看 PP-047 至 051。
+- **多图和矢量图**　PP-052 至 056 演示 05a 的图例配对与疑点复核。PP-057 至 060 用默认库的沉降图练习区分同色符号、折线节点和日期读数。
+
+新课使用 PlotPicker 0.5.0，另保留 15 集早期课程。早期画面中的「原图识别」在 0.5.0 中对应「一键识图导出」。
 
 ## 按你的任务选择入口
 
