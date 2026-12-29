@@ -1,18 +1,18 @@
-# PlotPicker 0.3.0
+# PlotPicker 0.4.0
 
 **从图片和文档中的图表读取数据，在 Excel 对照原图和复原图。** 已确认的点线数据还可导出为 TXT 或 DAT。 支持 Windows x64。
 
-[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.3.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
+[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.4.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
 
-**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). See [heatmaps and Python](docs/guide-en.md#redraw) for a worked example. [Download PlotPicker 0.3.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
+**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). See [heatmaps and Python](docs/guide-en.md#redraw) for a worked example. [Download PlotPicker 0.4.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
 
-**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。[ヒートマップの再現と Python](docs/guide-ja.md#redraw) もご覧ください。[PlotPicker 0.3.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
+**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。[ヒートマップの再現と Python](docs/guide-ja.md#redraw) もご覧ください。[PlotPicker 0.4.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
 
 ## 按你的任务选择入口
 
 | 我想做什么 | 从哪里开始 | 如何判断成功 |
 | --- | --- | --- |
-| 一张图直接出表 | Ctrl+I 导入 → [一键识图导出](docs/guide-zh-CN.md#guide) | 工作簿自动打开，先看“识图摘要”和各页“读数” |
+| 一张图直接出表 | Ctrl+I 导入 → [一键识图导出](docs/guide-zh-CN.md#guide) | 在输出目录打开工作簿，先看“识图摘要”和各页“读数” |
 | 复制同工况的 X、Y | [设置 → Excel 导出列](docs/guide-zh-CN.md#export) | “读数 1”每个系列独占一对坐标列，按需增加像素、方法和提示 |
 | 读柱形图和混合图 | [按类别核对柱端和折线](docs/guide-zh-CN.md#bars) | 逐项检查图上标注、读数空格及百分比右轴 |
 | 查看色场或重画热图 | [设置 → Excel 特殊图形复原](docs/guide-zh-CN.md#redraw) | 切换高清图片或单元格像素，复制“Python 复原 1”中的脚本 |
@@ -29,7 +29,7 @@
 
 ## 下载、安装和升级
 
-**[查看 PlotPicker 0.3.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.3.0)**
+**[查看 PlotPicker 0.4.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0)**
 
 适用于 **Windows x64**。下列两个附件任选一个即可，安装时无需联网、另装 Python 或下载组件。
 
@@ -40,32 +40,36 @@
 
 | 下载 | 字节数 | SHA-256 |
 | --- | ---: | --- |
-| [PlotPicker-0.3.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.3.0/PlotPicker-0.3.0-Full-x64.zip) | 87569766 | `536dc09056e5fc6f2f70d5a6662f10dec654d48fc40ed753c9d68c2bce6dad2e` |
-| [PlotPicker-0.3.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.3.0/PlotPicker-0.3.0-Setup-x64.exe) | 87567892 | `0b9a730d6a15acf5fc5ca5902fb0a1450af77418312208ab9af4791d24476c76` |
+| [PlotPicker-0.4.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.4.0/PlotPicker-0.4.0-Full-x64.zip) | 183597510 | `ae8ea10b23535aad7fc148ef02d3f1d1f4d55a4eb266f7c2d1003d38b5ee80ab` |
+| [PlotPicker-0.4.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.4.0/PlotPicker-0.4.0-Setup-x64.exe) | 183596467 | `c584f3c363fc199df8f2d64e69c33d98afd219248662b3343694f4e371def054` |
 
-## 0.3.0 更新内容
+## 0.4.0 更新内容
 
-- **按工况整理读数**　每个子图单独一页，同一工况的试验和预测坐标并排。像素位置、取数方法和复核提示可分别添加。双图配读结果可直接复制 εₐ、q、p 三列。
-- **复原更多图形**　柱图、气泡图、区间和统计图等按图形组织字段。Excel 可直接绘制的图形保留可编辑图表。矩阵热图和二维色场默认显示高清图片，改值时需要颜色联动可切换为单元格像素。
-- **复制绘图代码**　特殊图形可在“Python 复原 1”等独立工作表复制含数据的脚本。查看工作簿无需启用宏或安装 Python。
-- **编辑与对照**　支持补点、擦除、沿笔画重排、固定放大镜和跨子图显示全部曲线。可一次复制当前系列坐标或当前子图中所有系列的明细。
+- 内置智能助手、MCP 和 CLI 共用工作台控件，可按控件编号定位、操作并回读。文献处理和整图检查可查看任务结束后的实际结果。
+- 新增默认工程库，支持中英文等十种界面语言。可直接编辑识别表、撤销修改，查看工程历史及恢复最近的识图结果。
+- 改进多子图、共享坐标轴、三轴试验曲线和照片读数。文档批量取图支持续跑，导出时可单独保留直接观测点。
+- 中文帮助补充自动化、标定、复核和恢复示例。请在升级前保存工作并退出旧版，识图结果请结合原图复核。
+
+### 从工作台核对三端操作
+
+启动一个工作台。在内置智能助手中输入“帮我点一下当前的阶段引导，转到它推荐的位置”，核对操作计划和实际跳转。也可以在安装目录打开 PowerShell，运行 `.\plotpicker.cmd ui audit` 检查控件登记，再用 `.\plotpicker.cmd ui state` 查看当前阶段和点数。MCP 客户端可连接同一工作台。处理文档时请等待任务结束，打开实际输出文件检查结果。
 
 ## 核对文件
 
 在下载目录打开 PowerShell，根据实际下载的文件运行对应命令。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.3.0-Full-x64.zip
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.3.0-Setup-x64.exe
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.4.0-Full-x64.zip
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.4.0-Setup-x64.exe
 ~~~
 
 比对上表中的完整摘要，大小写不影响结果。若不一致，请停止安装并重新下载。安装程序未附 Windows Authenticode 数字签名。软件内的更新清单使用独立的 Ed25519 签名。
 
-## 安装或升级到 0.3.0
+## 安装或升级到 0.4.0
 
 1. 保存项目和待核稿，退出正在运行的 PlotPicker。首次安装直接运行已核验的 EXE，覆盖升级请保留原安装目录。桌面快捷方式默认勾选，可取消。
 2. 已安装旧版也可以在“帮助 → 关于 PlotPicker”检查更新。核对版本和文件大小后确认下载。程序校验通过后会再次询问是否退出并安装。选择“否”可继续工作。
-3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.3.0。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
+3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.4.0。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
 
 安装版启动约 4 秒后在后台检查更新。离线仍可用本机取数功能。下载或校验失败时请保留旧版并稍后重试。
 
@@ -104,7 +108,7 @@ Get-FileHash -Algorithm SHA256 .\PlotPicker-0.3.0-Setup-x64.exe
 | .txt | 保留列名和工况，筛选多系列明细 | UTF-8、制表符分列，名称按文本导入 |
 | .dat | 绘图软件读取两列数值 | 跳过 # 注释，用空行区分连续段 |
 
-导出 Excel 后若提示已保存但未能自动打开，按提示找到文件，为 .xlsx 指定 Excel 或 WPS 等默认程序。批量取图和命令行只写入文件。旧版二进制 DOC、WPS 文档可能需要本机转换器，也可以先另存为 DOCX 或 PDF。
+导出 Excel 后到输出目录找到文件，为 .xlsx 指定 Excel 或 WPS 等默认程序。批量取图和命令行只写入文件。旧版二进制 DOC、WPS 文档可能需要本机转换器，也可以先另存为 DOCX 或 PDF。
 
 <a name="cli"></a>
 
