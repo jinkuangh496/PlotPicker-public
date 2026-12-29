@@ -1,4 +1,6 @@
-# PlotPicker 0.4.0 user guide
+# PlotPicker 0.5.0 user guide
+
+**Reading a PDF**  Import a single-page vector plot directly to inspect paths and individual markers. For a paper with multiple pages, use the batch workflow to select pages and chart regions. Check axes, units and legends before export. HEIC and HEIF require Windows codecs.
 
 Press F1 for the offline Chinese help. The interface offers ten languages. Save a separate working copy from the sample library. Check and edit recognition tables, then export a copy. Ctrl+Alt+R reopens the last successful recognition snapshot. Review each assistant plan and check your data policy before using a cloud service.
 
