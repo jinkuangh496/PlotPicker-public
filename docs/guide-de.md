@@ -1,5 +1,7 @@
 # PlotPicker 0.5.0 · Handbuch
 
+[简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · **Deutsch** · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
+
 [PlotPicker](../README.md) · [Herunterladen · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
 
 Lesen Sie Werte aus Diagrammen in Bildern und PDFs ab. Vergleichen Sie die Kurven in Excel mit dem Original.
@@ -118,6 +120,8 @@ Fügen Sie zum Test C14 mit einer Bildunterschrift in eine DOCX-Datei ein. Prüf
 Speichern Sie bestätigte Arbeit mit **Ctrl+S** als .plotpicker oder mit **Ctrl+Shift+S** unter neuem Namen. Für einen noch ungeprüften Entwurf wählen Sie **Prüfen → Entwurf** und speichern eine .plotdraft-Datei. Erstellen Sie unter **Datei → Projekte → Neue Ablage** eine .plotlibrary für mehrere Projekte.
 
 Vergeben Sie Namen und Notiz und nehmen Sie das Projekt auf. Suchen Sie nach Titel, Notiz oder ursprünglichem Dateinamen und öffnen Sie einen Treffer per Doppelklick. Mit **Aktualisieren** ersetzen Sie den markierten Eintrag. Eine separate Datei aktualisiert die Ablage nicht. **Kopieren** sichert die gesamte Ablage und hält die Verbindung zum Original. Trennen Sie die Verbindung vor dem Verschieben. Schützen Sie die unverschlüsselte SQLite-Datei wie die Originalbilder.
+
+Gelöschte Projekte landen im **Papierkorb** der Bibliothek. Markieren Sie dort den Eintrag und wählen Sie **Als Kopie wiederherstellen**. Die Kopie erhält eine neue ID.
 
 <a name="assistant"></a>
 

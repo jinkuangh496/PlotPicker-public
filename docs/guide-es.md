@@ -1,5 +1,7 @@
 # PlotPicker 0.5.0 · Manual
 
+[简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · **Español** · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
+
 [PlotPicker](../README.md) · [Descargar · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
 
 Extraiga datos de gráficos en imágenes y PDF. Compare las curvas con el original en Excel.
@@ -128,6 +130,8 @@ Pulse **Ctrl+S** para guardar el trabajo confirmado en un archivo `.plotpicker` 
 Para reunir varios proyectos, seleccione **Archivo → Proyectos → Nueva base**. Asigne un nombre y una nota al proyecto actual y guárdelo en la biblioteca `.plotlibrary`. Busque por título, nota o archivo original. Haga doble clic en una fila para continuar. Para reemplazar una entrada, selecciónela y confirme **Actualizar**. Guardar un archivo independiente deja la entrada intacta.
 
 **Guardar como** genera una copia portátil del proyecto. **Copiar** duplica la biblioteca y mantiene conectado el original. Desconéctela antes de moverla. La base SQLite se guarda sin cifrar. Protéjala igual que las imágenes.
+
+Los proyectos eliminados pasan a la **Papelera** de la biblioteca. Seleccione el proyecto y pulse **Restaurar como copia** para recuperarlo con un identificador nuevo.
 
 <a name="assistant"></a>
 

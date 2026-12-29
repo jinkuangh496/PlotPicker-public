@@ -1,5 +1,7 @@
 # PlotPicker 0.5.0 · Manual do usuário
 
+[简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · **Português (Brasil)** · [Русский](guide-ru.md)
+
 [PlotPicker](../README.md) · [Baixar · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
 
 Extraia dados de gráficos em imagens e PDFs e compare as curvas com o original no Excel.
@@ -110,6 +112,8 @@ Teste inserindo C14 em um DOCX vazio, com uma legenda numerada abaixo. Procure a
 Use Ctrl+S para salvar o projeto confirmado em `.plotpicker`, Ctrl+Shift+S para salvar como outro arquivo e **Revisar → Rascunho** para preservar uma revisão em `.plotdraft`. Para reunir projetos, abra **Arquivo → Projetos → Nova base** e crie um arquivo `.plotlibrary`.
 
 Informe um nome e notas, salve o projeto na base e procure pelo título, pelas notas ou pelo nome original. Dê dois cliques em uma linha para retomar. Para substituir a entrada, selecione-a e confirme **Atualizar**. Salvar uma cópia separada mantém a entrada anterior. Você pode copiar a base inteira mantendo a original conectada. Desconecte antes de mover o arquivo. Proteja a base SQLite, que não é criptografada. A exclusão de uma entrada não pode ser desfeita.
+
+Os projetos excluídos vão para a **Lixeira** da biblioteca. Selecione o projeto e clique em **Restaurar como cópia** para recuperá-lo com um novo identificador.
 
 <a name="assistant"></a>
 

@@ -1,5 +1,7 @@
 # PlotPicker 0.5.0 · 사용 설명서
 
+[简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · **한국어** · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
+
 [PlotPicker](../README.md) · [다운로드 · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
 
 이미지와 PDF의 그래프에서 데이터를 추출하고 Excel에서 원본과 곡선을 비교하세요.
@@ -116,6 +118,8 @@ python plot.py
 확정한 작업은 **Ctrl+S**로 `.plotpicker`에 저장하고 다른 이름으로 저장할 때는 **Ctrl+Shift+S**를 누릅니다. 검토 중인 초안은 **검토 → 임시 저장**으로 `.plotdraft`에 보관하세요. 여러 프로젝트는 **파일 → 프로젝트 → 새 라이브러리**에서 `.plotlibrary`를 만듭니다.
 
 이름과 비고를 입력하고 현재 그림을 저장합니다. 제목, 비고 또는 원본 파일명으로 검색하고 행을 두 번 클릭하면 작업을 이어갈 수 있습니다. 개별 파일을 저장한 뒤에도 라이브러리 항목은 따로 **업데이트**해야 합니다. 라이브러리 전체를 복사해도 기존 연결이 유지됩니다. 옮기기 전에 연결을 해제하세요. 라이브러리는 암호화되지 않은 SQLite 파일이므로 원본 이미지와 같은 수준으로 보호합니다.
+
+삭제한 프로젝트는 라이브러리의 **휴지통**으로 이동합니다. 해당 항목을 선택하고 **복사본으로 복원**을 누르면 새 ID로 복원됩니다.
 
 <a name="assistant"></a>
 

@@ -1,5 +1,7 @@
 # PlotPicker 0.5.0 · Manuel
 
+[简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · **Français** · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
+
 [PlotPicker](../README.md) · [Télécharger · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
 
 Extrayez les données des graphiques d’images ou de PDF et comparez les courbes à l’original dans Excel.
@@ -114,6 +116,8 @@ Pour tester, insérez C14 dans un DOCX et ajoutez une légende sous la figure. V
 Dans **Fichier → Projets**, recherchez `01-001` et appuyez sur Entrée. Double-cliquez sur le résultat pour l’ouvrir. La première connexion crée une copie personnelle de la base d’exemples. Une mise à jour conserve cette copie. Utilisez **Ctrl+Maj+S** pour travailler sur un fichier distinct. **Ctrl+S** enregistre le projet validé au format `.plotpicker`. **Réviser → Brouillon** conserve un travail en cours au format `.plotdraft`.
 
 Pour regrouper des projets, choisissez **Créer base**, nommez le fichier `.plotlibrary`, ajoutez une note et cliquez sur **Stocker**. Sélectionnez une entrée puis **Actualiser** pour la remplacer. Enregistrer séparément ne modifie pas la base. Faites-en une copie avant de la déplacer et déconnectez-la d’abord. Le fichier SQLite contient des images et des relevés en clair.
+
+Les projets supprimés sont placés dans la **Corbeille** de la bibliothèque. Sélectionnez le projet et cliquez sur **Restaurer une copie** pour le récupérer sous un nouvel identifiant.
 
 <a name="assistant"></a>
 
