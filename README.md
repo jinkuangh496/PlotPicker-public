@@ -1,12 +1,29 @@
 # PlotPicker 0.5.0
 
-**从图片和文档中的图表读取数据，在 Excel 对照原图和复原图。** 已确认的点线数据还可导出为 TXT 或 DAT。 支持 Windows x64。
+[简体中文](docs/guide-zh-CN.md) · [繁體中文](docs/guide-zh-TW.md) · [English](docs/guide-en.md) · [日本語](docs/guide-ja.md) · [한국어](docs/guide-ko.md) · [Deutsch](docs/guide-de.md) · [Français](docs/guide-fr.md) · [Español](docs/guide-es.md) · [Português (Brasil)](docs/guide-pt-BR.md) · [Русский](docs/guide-ru.md)
 
-[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.5.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [视频教程（60 集）](#video-tutorials) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
+**Windows x64** · [EXE / ZIP](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](#install) · [视频教程（60 集）](#video-tutorials) · [第一次取点](#first-point) · [命令行示例](#cli)
 
-**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). See [heatmaps and Python](docs/guide-en.md#redraw) for a worked example. [Download PlotPicker 0.5.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
+| Language | PlotPicker | 05a → Excel |
+| --- | --- | --- |
+| **[简体中文](docs/guide-zh-CN.md)** | 从图片或 PDF 读取数据，在 Excel 里核对原图和曲线。 [下载](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [第一次取点](docs/guide-zh-CN.md#first) · [一键识图导出](docs/guide-zh-CN.md#guide) |
+| **[繁體中文](docs/guide-zh-TW.md)** | 從圖片或 PDF 擷取圖表資料，在 Excel 中對照原圖與曲線。 [下載](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [第一次取點](docs/guide-zh-TW.md#first) · [一鍵辨識匯出](docs/guide-zh-TW.md#guide) |
+| **[English](docs/guide-en.md)** | Digitize charts in images and PDFs. Compare the extracted curves with the original in Excel. [Download](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [Pick your first point](docs/guide-en.md#first) · [Auto export](docs/guide-en.md#guide) |
+| **[日本語](docs/guide-ja.md)** | 画像や PDF のグラフを数値化し、Excel で元の図と曲線を照合できます。 [ダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [最初の 1 点を読む](docs/guide-ja.md#first) · [自動出力](docs/guide-ja.md#guide) |
+| **[한국어](docs/guide-ko.md)** | 이미지와 PDF의 그래프에서 데이터를 추출하고 Excel에서 원본과 곡선을 비교하세요. [다운로드](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [첫 점 찍기](docs/guide-ko.md#first) · [자동 내보내기](docs/guide-ko.md#guide) |
+| **[Deutsch](docs/guide-de.md)** | Lesen Sie Werte aus Diagrammen in Bildern und PDFs ab. Vergleichen Sie die Kurven in Excel mit dem Original. [Herunterladen](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [Ersten Punkt bestimmen](docs/guide-de.md#first) · [Autoexport](docs/guide-de.md#guide) |
+| **[Français](docs/guide-fr.md)** | Extrayez les données des graphiques d’images ou de PDF et comparez les courbes à l’original dans Excel. [Télécharger](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [Relever un premier point](docs/guide-fr.md#first) · [Export automatique](docs/guide-fr.md#guide) |
+| **[Español](docs/guide-es.md)** | Extraiga datos de gráficos en imágenes y PDF. Compare las curvas con el original en Excel. [Descargar](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [Marcar el primer punto](docs/guide-es.md#first) · [Exportación automática](docs/guide-es.md#guide) |
+| **[Português (Brasil)](docs/guide-pt-BR.md)** | Extraia dados de gráficos em imagens e PDFs e compare as curvas com o original no Excel. [Baixar](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [Marcar o primeiro ponto](docs/guide-pt-BR.md#first) · [Exportação automática](docs/guide-pt-BR.md#guide) |
+| **[Русский](docs/guide-ru.md)** | Получите данные графиков из изображений и PDF. Сравните кривые с оригиналом в Excel. [Скачать](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) | [Снять первую точку](docs/guide-ru.md#first) · [Автоэкспорт](docs/guide-ru.md#guide) |
 
-**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。[ヒートマップの再現と Python](docs/guide-ja.md#redraw) もご覧ください。[PlotPicker 0.5.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
+**Excel · Python**　[热图复原](docs/guide-zh-CN.md#redraw) · [Heatmap reconstruction](docs/guide-en.md#redraw) · [ヒートマップの再現](docs/guide-ja.md#redraw)
+
+请在 **设置 → 语言 / Language** 选择界面语言。0.5.0 随附的 F1 手册为简体中文。其他语言请使用上方链接。
+
+Select the interface language under **设置 → 语言 / Language**. In 0.5.0, F1 opens the Simplified Chinese manual. Use the links above for the other languages.
+
+**从图片和文档中的图表读取数据，在 Excel 对照原图和复原图。** 已确认的点线数据还可导出为 TXT 或 DAT。
 
 <a name="video-tutorials"></a>
 ## 一分钟学取数 · 60 集视频教程
