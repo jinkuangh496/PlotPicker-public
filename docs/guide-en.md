@@ -1,4 +1,8 @@
-# PlotPicker 0.3.0 user guide
+# PlotPicker 0.4.0 user guide
+
+Press F1 for the offline Chinese help. The interface offers ten languages. Save a separate working copy from the sample library. Check and edit recognition tables, then export a copy. Ctrl+Alt+R reopens the last successful recognition snapshot. Review each assistant plan and check your data policy before using a cloud service.
+
+With one workspace open, run `.\plotpicker.cmd ui audit` in PowerShell from the installation folder. Use `.\plotpicker.cmd ui state` to read the current tab and point count. After a write, read the control again and verify the result once background processing finishes.
 
 [Home](../README.md) · [简体中文](guide-zh-CN.md) · [日本語](guide-ja.md)
 
@@ -396,7 +400,7 @@ The title bar shows the remaining days of the 30-day trial or the activation sta
 
 Use the [installation guide](../README.md#install). In the GitHub release's Assets, choose the standalone EXE or extract the full ZIP first. Verify the SHA-256 listed for the exact file. The automatic source archives contain public documentation only.
 
-The installed app checks for updates about four seconds after startup. Use **帮助 → 关于 PlotPicker** and choose Yes to check manually. Confirm the offered version and size before downloading. Save your work. The client verifies the signed manifest and installer hash, then asks separately whether to install. Decline to keep working or confirm to exit and open Setup. Keep the original installation directory and check the version after restart. Version 0.3.0 selects the desktop shortcut by default.
+The installed app checks for updates about four seconds after startup. Use **帮助 → 关于 PlotPicker** and choose 检查更新 to check manually. Confirm the offered version and size before downloading. Save your work. The client verifies the signed manifest and installer hash, then asks separately whether to install. Decline to keep working or confirm to exit and open Setup. Keep the original installation directory and check the version after restart. Version 0.3.0 selects the desktop shortcut by default.
 
 <a name="faq"></a>
 
