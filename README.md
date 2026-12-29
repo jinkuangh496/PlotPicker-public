@@ -1,12 +1,12 @@
-# PlotPicker 0.4.0
+# PlotPicker 0.5.0
 
 **从图片和文档中的图表读取数据，在 Excel 对照原图和复原图。** 已确认的点线数据还可导出为 TXT 或 DAT。 支持 Windows x64。
 
-[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.4.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
+[简体中文使用手册](docs/guide-zh-CN.md) · [English user guide](docs/guide-en.md) · [日本語操作ガイド](docs/guide-ja.md) · [下载 0.5.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [安装与校验](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
 
-**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). See [heatmaps and Python](docs/guide-en.md#redraw) for a worked example. [Download PlotPicker 0.4.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
+**English** — Digitize charts from images, PDFs and documents. Follow the [05a exercise](docs/guide-en.md#first) to verify one point in Excel, or jump to [one-click export](docs/guide-en.md#guide). See [heatmaps and Python](docs/guide-en.md#redraw) for a worked example. [Download PlotPicker 0.5.0](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) for Windows x64. Choose the standalone EXE or extract the full ZIP first.
 
-**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。[ヒートマップの再現と Python](docs/guide-ja.md#redraw) もご覧ください。[PlotPicker 0.4.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
+**日本語** — 画像や文書のグラフを数値化します。[05a で 1 点を読む](docs/guide-ja.md#first)か、[Excel への一括出力](docs/guide-ja.md#guide)から始められます。[ヒートマップの再現と Python](docs/guide-ja.md#redraw) もご覧ください。[PlotPicker 0.5.0 をダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0)し、単体の EXE を実行するか、完全版 ZIP を展開してインストールしてください。
 
 ## 按你的任务选择入口
 
@@ -29,7 +29,7 @@
 
 ## 下载、安装和升级
 
-**[查看 PlotPicker 0.4.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.4.0)**
+**[查看 PlotPicker 0.5.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0)**
 
 适用于 **Windows x64**。下列两个附件任选一个即可，安装时无需联网、另装 Python 或下载组件。
 
@@ -40,44 +40,50 @@
 
 | 下载 | 字节数 | SHA-256 |
 | --- | ---: | --- |
-| [PlotPicker-0.4.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.4.0/PlotPicker-0.4.0-Full-x64.zip) | 183597510 | `ae8ea10b23535aad7fc148ef02d3f1d1f4d55a4eb266f7c2d1003d38b5ee80ab` |
-| [PlotPicker-0.4.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.4.0/PlotPicker-0.4.0-Setup-x64.exe) | 183596467 | `c584f3c363fc199df8f2d64e69c33d98afd219248662b3343694f4e371def054` |
+| [PlotPicker-0.5.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.5.0/PlotPicker-0.5.0-Full-x64.zip) | 197399794 | `62201eb0aa3aef0bafc9c09932fbac4ecf4838274b44df16d140c8cfae81fe0e` |
+| [PlotPicker-0.5.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.5.0/PlotPicker-0.5.0-Setup-x64.exe) | 197398751 | `50c34691ce8c9040096d362f674008d5c436c0a1f1418d4aa4985522536075f4` |
 
-## 0.4.0 更新内容
+## 0.5.0 更新内容
 
-- 内置智能助手、MCP 和 CLI 共用工作台控件，可按控件编号定位、操作并回读。文献处理和整图检查可查看任务结束后的实际结果。
-- 新增默认工程库，支持中英文等十种界面语言。可直接编辑识别表、撤销修改，查看工程历史及恢复最近的识图结果。
-- 改进多子图、共享坐标轴、三轴试验曲线和照片读数。文档批量取图支持续跑，导出时可单独保留直接观测点。
-- 中文帮助补充自动化、标定、复核和恢复示例。请在升级前保存工作并退出旧版，识图结果请结合原图复核。
+- 新增单页 PDF、SVG、WMF 等矢量图原样导入，支持沿曲线取样、检查独立测点和同色异型标记。多页 PDF 可按页码与图框取数。
+- 扩展图片格式、年份和日期时间刻度识别，改进密集测点、重叠符号与沉降图判读。HEIC 和 HEIF 使用 Windows 系统解码扩展。
+- 新版默认工程库新增 18 份矢量练习，保留原有个人库。改进工作台导航、助手本地会话与下载进度显示，统一“一键识图导出”按钮名称。
+- 请保存工程并退出旧版后安装。自动识图结果请对照原图核对。
 
 ### 从工作台核对三端操作
 
 启动一个工作台。在内置智能助手中输入“帮我点一下当前的阶段引导，转到它推荐的位置”，核对操作计划和实际跳转。也可以在安装目录打开 PowerShell，运行 `.\plotpicker.cmd ui audit` 检查控件登记，再用 `.\plotpicker.cmd ui state` 查看当前阶段和点数。MCP 客户端可连接同一工作台。处理文档时请等待任务结束，打开实际输出文件检查结果。
+
+### 选择 PDF 入口
+
+- 一张单页矢量图用 **Ctrl+Alt+I** 原样导入，放大检查曲线和标记。
+- 按页挑图用 **Ctrl+B** 打开文献页，选择 PDF 和草稿目录，填写页码后查找图框。核对勾选项再运行，打开草稿复核。
+- 需要整份文档的结果时在助手中选择 **批量取图**，在输出目录查看工作簿和清单。
 
 ## 核对文件
 
 在下载目录打开 PowerShell，根据实际下载的文件运行对应命令。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.4.0-Full-x64.zip
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.4.0-Setup-x64.exe
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.5.0-Full-x64.zip
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.5.0-Setup-x64.exe
 ~~~
 
 比对上表中的完整摘要，大小写不影响结果。若不一致，请停止安装并重新下载。安装程序未附 Windows Authenticode 数字签名。软件内的更新清单使用独立的 Ed25519 签名。
 
-## 安装或升级到 0.4.0
+## 安装或升级到 0.5.0
 
 1. 保存项目和待核稿，退出正在运行的 PlotPicker。首次安装直接运行已核验的 EXE，覆盖升级请保留原安装目录。桌面快捷方式默认勾选，可取消。
 2. 已安装旧版也可以在“帮助 → 关于 PlotPicker”检查更新。核对版本和文件大小后确认下载。程序校验通过后会再次询问是否退出并安装。选择“否”可继续工作。
-3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.4.0。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
+3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.5.0。按 F1 打开带图示、练习图和搜索功能的离线中文帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
 
 安装版启动约 4 秒后在后台检查更新。离线仍可用本机取数功能。下载或校验失败时请保留旧版并稍后重试。
 
 ## 快速出表与导出修订稿
 
-**按原图快速出表**　按 Ctrl+I 导入图片，点击绿色的“一键识图导出”。有当前图片时直接识别。若只保留启动时未操作的默认 05a，或已关闭项目，会先弹出选图框。取消选图没有输出。识别在本机执行，无需模型密钥。
+**按原图快速出表**　按 Ctrl+I 导入图片，点击“一键识图导出”。有当前图片时直接识别。若只保留启动时未操作的默认 05a，或已关闭项目，会先弹出选图框。取消选图没有输出。识别在本机执行，无需模型密钥。
 
-工作簿通常保存在原图或项目旁边。粘贴的图片、主动载入的示例等没有原文件路径时，查看用户目录下的 `Documents\PlotPicker`。用原尺寸 C14 测试得到 **4 个工况、8 个系列、339 个点**。图片裁剪或压缩后结果可能不同。请按“识图摘要”核对图框、疑点和缺失页。
+工作簿通常保存在原图或项目旁边。粘贴的图片、主动载入的示例等没有原文件路径时，查看用户目录下的 `Documents\PlotPicker`。图片裁剪或压缩后结果可能不同。请按“识图摘要”核对图框、疑点和缺失页。
 
 **保留手动修正**　确认初稿并应用修改后按 Ctrl+S 保存项目，再按 Ctrl+E 导出已核对的点。一键识图每次都从当前原图重新读取。它会保留你的编辑，但不会把这些编辑合进一键生成的表格。
 
@@ -122,7 +128,7 @@ Get-FileHash -Algorithm SHA256 .\PlotPicker-0.4.0-Setup-x64.exe
 .\plotpicker.cmd ui describe
 ~~~
 
-**从练习图提取曲线**　下列命令在临时目录中创建一个新文件夹，生成 Excel 工作簿、可复核的工程和批量取图清单。本版实测整张 05 原图包含 3 张读数表、1,629 个候选点。请对照原图检查曲线与坐标。
+**从练习图提取曲线**　下列命令在临时目录中创建一个新文件夹，生成 Excel 工作簿、可复核的工程和批量取图清单。本版实测处理整张 05 原图得到 1 份工作簿，共有 1,629 个候选点，含沿线采样点。请对照原图核实测点和坐标。
 
 ~~~powershell
 $out = Join-Path $env:TEMP ("PlotPicker-" + [guid]::NewGuid())
