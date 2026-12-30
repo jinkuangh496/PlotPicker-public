@@ -1,8 +1,8 @@
-# PlotPicker 0.6.0 · Руководство
+# PlotPicker 0.7.0 · Руководство
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · **Русский**
 
-[PlotPicker](../README.md) · [Скачать · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.6.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Скачать · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.7.0) · [SHA-256](../README.md#install)
 
 Получите данные графиков из изображений и PDF. Сравните кривые с оригиналом в Excel.
 

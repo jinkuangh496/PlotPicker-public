@@ -1,4 +1,4 @@
-# PlotPicker 0.6.0 繁體中文使用手冊
+# PlotPicker 0.7.0 繁體中文使用手冊
 
 [简体中文](guide-zh-CN.md) · **繁體中文** · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
@@ -14,7 +14,7 @@
 
 **新版常用入口**　[分工況複製座標](#export) · [直柱和橫條](#bars) · [補點和重排](#pick) · [雙圖配讀](#pair) · [熱圖和 Python 復原](#redraw) · [按圖形查欄位](#read)
 
-本手冊對應 Windows x64 版 0.6.0。舊版可從「說明 → 關於 PlotPicker」檢查更新。按 F1 可開啟對應介面語言的離線手冊，檢視標註圖、儲存互動座標練習圖或開啟專題。專題中涉及的論文、試驗表、特定編號原圖和待核稿需要自行準備。命令範例中的檔名和路徑請換成自己的。
+本手冊對應 Windows x64 版 0.7.0。舊版可從「說明 → 關於 PlotPicker」檢查更新。按 F1 可開啟對應介面語言的離線手冊，檢視標註圖、儲存互動座標練習圖或開啟專題。專題中涉及的論文、試驗表、特定編號原圖和待核稿需要自行準備。命令範例中的檔名和路徑請換成自己的。
 
 ## 目錄
 
