@@ -1,14 +1,14 @@
-# PlotPicker 0.5.0 · Handbuch
+# PlotPicker 0.6.0 · Handbuch
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · **Deutsch** · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [Herunterladen · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Herunterladen · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.6.0) · [SHA-256](../README.md#install)
 
 Lesen Sie Werte aus Diagrammen in Bildern und PDFs ab. Vergleichen Sie die Kurven in Excel mit dem Original.
 
 **[05a · Ersten Punkt bestimmen](#first)** · [Autoexport](#guide) · [Excel, TXT, DAT](#export)
 
-Speichern Sie Ihre Arbeit und beenden Sie PlotPicker. Starten Sie die EXE direkt oder entpacken Sie zuerst das vollständige ZIP-Archiv. In 0.5.0 öffnet F1 das Handbuch auf vereinfachtem Chinesisch. Für Deutsch verwenden Sie diese Seite.
+Speichern Sie Ihre Arbeit und beenden Sie PlotPicker. Starten Sie die EXE direkt oder entpacken Sie zuerst das vollständige ZIP-Archiv. Das Setup schlägt die Windows-Anzeigesprache vor. F1 öffnet die Hilfe in der gewählten Sprache.
 
 [Vom Diagramm zur Datentabelle](#intro) · [Sprache wechseln und Hilfe öffnen](#language) · [Arbeitsbereich und Autoexport nach Excel](#guide) · [Schräge Fotos entzerren und Kopien speichern](#photos) · [Suchbereich bei der Erkennung wählen](#recognition-precision) · [Verdeckte Punkte in mehreren Teilbildern prüfen](#overlap) · [Diagrammtypen, Heatmaps und Python](#graphs) · [Säulen, Balken und zweite Achsen](#bars) · [Ergebnisse prüfen und Änderungen wiederherstellen](#review) · [Abbildungen aus PDF, Word und WPS extrahieren](#document-batch) · [Projekt, Entwurf und Projektablage](#library) · [Modell und Datenfreigabe im Assistenten](#assistant) · [WorkBuddy, Codex und PowerShell anbinden](#automation) · [Gesamtbild und beide Y-Achsen prüfen](#whole) · [Datumswerte, Spannungsskalen und verdeckte Symbole](#readings) · [Erster Messpunkt mit 05a](#first) · [Kurvenäste verfolgen und Lücken erkennen](#journey) · [Optionale Bildhilfe und lokale Modelle](#vision) · [Schnellauswahl und einzelne PDF-Seiten](#literature) · [Bilder importieren und Projekte wechseln](#files)
 
@@ -34,7 +34,7 @@ Für eine schnelle Tabelle genügt oft der Autoexport. Für einzelne Messwerte �
 
 Einstellungen → Sprache → Deutsch · Hilfe → Kurzhilfe
 
-Speichern Sie Ihre Arbeit und beenden Sie PlotPicker. Starten Sie die EXE direkt oder entpacken Sie zuerst das vollständige ZIP-Archiv. In 0.5.0 öffnet F1 das Handbuch auf vereinfachtem Chinesisch. Für Deutsch verwenden Sie diese Seite.
+Das Setup schlägt die Windows-Anzeigesprache vor. F1 öffnet die Hilfe in der gewählten Sprache.
 
 <a name="guide"></a>
 

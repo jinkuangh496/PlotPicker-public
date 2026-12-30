@@ -1,16 +1,16 @@
-# PlotPicker 0.5.0 user guide
+# PlotPicker 0.6.0 user guide
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · **English** · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
 **Reading a PDF**  Import a single-page vector plot directly to inspect paths and individual markers. For a paper with multiple pages, use the batch workflow to select pages and chart regions. Check axes, units and legends before export. HEIC and HEIF require Windows codecs.
 
-Press F1 for the offline Chinese help. The interface offers ten languages. Save a separate working copy from the sample library. Check and edit recognition tables, then export a copy. Ctrl+Alt+R reopens the last successful recognition snapshot. Review each assistant plan and check your data policy before using a cloud service.
+Setup suggests your Windows display language. Press F1 for offline help in the current interface language. The interface offers ten languages. Save a separate working copy from the sample library. Check and edit recognition tables, then export a copy. Ctrl+Alt+R reopens the last successful recognition snapshot. Review each assistant plan and check your data policy before using a cloud service.
 
 With one workspace open, run `.\plotpicker.cmd ui audit` in PowerShell from the installation folder. Use `.\plotpicker.cmd ui state` to read the current tab and point count. After a write, read the control again and verify the result once background processing finishes.
 
 [Home](../README.md)
 
-This guide covers the 34 main topics in the Windows x64 help. Chinese labels match the buttons and worksheet tabs you will see. Start with [one point on 05a](#first) or [one-click Excel export](#guide). Press F1 for the illustrated Chinese help and interactive practice charts. Some specialist examples require your own source papers or test figures.
+This guide covers the 34 main topics in the Windows x64 help. Chinese labels match the buttons and worksheet tabs you will see. Start with [one point on 05a](#first) or [one-click Excel export](#guide). Press F1 for the illustrated help and interactive practice charts. Some specialist examples require your own source papers or test figures.
 
 ## Contents
 
@@ -394,7 +394,7 @@ Use a new destination for each attempt. Directory scanning covers the first leve
 | Ctrl+Z / Ctrl+Y / Esc | Undo / redo / cancel an edit or preview |
 | Ctrl+Shift+A / Ctrl+Shift+R | Check all panels / review a whole segment |
 | Ctrl+E / Ctrl+Shift+E | Export all panels with data / export a selected pair |
-| F1, then Ctrl+F or Ctrl+P | Search or print the local Chinese manual |
+| F1, then Ctrl+F or Ctrl+P | Search or print the local manual |
 
 The title bar shows the remaining days of the 30-day trial or the activation status. In **帮助 → 注册与授权**, copy the machine code, follow the dialog instructions and use **验证激活码**. After expiry, viewing and saving remain available. Picking, draft creation and confirmation, export and CLI processing require a valid license. Keep activation details private.
 

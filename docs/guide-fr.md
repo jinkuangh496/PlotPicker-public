@@ -1,14 +1,14 @@
-# PlotPicker 0.5.0 · Manuel
+# PlotPicker 0.6.0 · Manuel
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · **Français** · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [Télécharger · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Télécharger · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.6.0) · [SHA-256](../README.md#install)
 
 Extrayez les données des graphiques d’images ou de PDF et comparez les courbes à l’original dans Excel.
 
 **[05a · Relever un premier point](#first)** · [Export automatique](#guide) · [Excel, TXT, DAT](#export)
 
-Enregistrez votre travail et fermez PlotPicker. Lancez le fichier EXE directement ou décompressez d’abord toute l’archive ZIP. Dans la version 0.5.0, F1 ouvre le manuel en chinois simplifié. Consultez cette page pour lire le manuel en français.
+Enregistrez votre travail et fermez PlotPicker. Lancez le fichier EXE directement ou décompressez d’abord toute l’archive ZIP. Le programme d’installation propose la langue d’affichage de Windows. F1 ouvre l’aide dans la langue de l’interface.
 
 [Choisir une méthode de lecture](#intro) · [Changer de langue et consulter l’aide rapide](#language) · [Reconnaître une image et créer un classeur](#guide) · [Redresser une photo ou un lot de pages](#photos) · [Régler la tolérance de détection](#recognition-precision) · [Retrouver les symboles masqués entre plusieurs panneaux](#overlap) · [Lire les graphiques et reconstruire une carte de chaleur](#graphs) · [Contrôler les barres et les graphiques mixtes](#bars) · [Vérifier les relevés et récupérer le travail](#review) · [Extraire des figures de PDF, Word, WPS et images](#document-batch) · [Enregistrer, reprendre et partager des projets](#library) · [Configurer un modèle et contrôler les échanges](#assistant) · [Connecter WorkBuddy, Codex ou PowerShell](#automation) · [Examiner tous les panneaux et les axes doubles](#whole) · [Interpréter les dates, les contraintes et les symboles](#readings) · [Mesurer un premier point sur 05a](#first) · [Suivre une branche et préserver les lacunes](#journey) · [Examiner les suggestions d’un modèle visuel](#vision) · [Saisir un tracé et sélectionner des pages PDF](#literature) · [Importer une image et changer de projet](#files)
 
@@ -34,7 +34,7 @@ Pour obtenir rapidement un tableau, utilisez **Export auto**. Pour relever quelq
 
 Paramètres → Langue → Français · Aide → Aide rapide
 
-Enregistrez votre travail et fermez PlotPicker. Lancez le fichier EXE directement ou décompressez d’abord toute l’archive ZIP. Dans la version 0.5.0, F1 ouvre le manuel en chinois simplifié. Consultez cette page pour lire le manuel en français.
+Le programme d’installation propose la langue d’affichage de Windows. F1 ouvre l’aide dans la langue de l’interface.
 
 <a name="guide"></a>
 

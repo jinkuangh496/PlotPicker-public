@@ -1,14 +1,14 @@
-# PlotPicker 0.5.0 · Manual
+# PlotPicker 0.6.0 · Manual
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · **Español** · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [Descargar · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Descargar · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.6.0) · [SHA-256](../README.md#install)
 
 Extraiga datos de gráficos en imágenes y PDF. Compare las curvas con el original en Excel.
 
 **[05a · Marcar el primer punto](#first)** · [Exportación automática](#guide) · [Excel, TXT, DAT](#export)
 
-Guarde su trabajo y cierre PlotPicker. Ejecute el EXE directamente o extraiga primero todo el ZIP. En la versión 0.5.0, F1 abre el manual en chino simplificado. Consulte esta página para leerlo en español.
+Guarde su trabajo y cierre PlotPicker. Ejecute el EXE directamente o extraiga primero todo el ZIP. El instalador propone el idioma de Windows. F1 abre la ayuda en el idioma de la interfaz.
 
 [De una gráfica a una tabla de datos](#intro) · [Cambiar de idioma y consultar la ayuda](#language) · [Orientarse y exportar a Excel en un clic](#guide) · [Corregir fotos y guardar copias por lotes](#photos) · [Tolerancia automática, de 3 o de 5 píxeles](#recognition-precision) · [Resolver símbolos solapados y puntos ausentes](#overlap) · [Interpretar gráficas y reconstruir mapas de calor](#graphs) · [Columnas, barras horizontales y gráficas combinadas](#bars) · [Volver al original y recuperar el trabajo](#review) · [Extraer figuras de PDF, Word, WPS e imágenes](#document-batch) · [Guardar, reabrir y compartir proyectos](#library) · [Configurar el asistente y controlar qué se comparte](#assistant) · [Conectar WorkBuddy, Codex y PowerShell](#automation) · [Revisar todos los paneles, las fechas y el segundo eje Y](#whole) · [Agrupar fechas e interpretar escalas de esfuerzo](#readings) · [Medir el primer punto del ejemplo 05a](#first) · [Seguir un tramo y revisar las bifurcaciones](#journey) · [Revisar las sugerencias del modelo de visión](#vision) · [Capturar una curva y elegir páginas de un PDF](#literature) · [Importar, guardar y cerrar](#files)
 
@@ -34,7 +34,7 @@ Para obtener una tabla rápida, importe una imagen y pulse **Autoexportar**. Si 
 
 Ajustes → Idioma → Español · Ayuda → Ayuda rápida
 
-Guarde su trabajo y cierre PlotPicker. Ejecute el EXE directamente o extraiga primero todo el ZIP. En la versión 0.5.0, F1 abre el manual en chino simplificado. Consulte esta página para leerlo en español.
+El instalador propone el idioma de Windows. F1 abre la ayuda en el idioma de la interfaz.
 
 <a name="guide"></a>
 

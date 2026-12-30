@@ -1,14 +1,14 @@
-# PlotPicker 0.5.0 · 사용 설명서
+# PlotPicker 0.6.0 · 사용 설명서
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · **한국어** · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [다운로드 · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.5.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [다운로드 · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.6.0) · [SHA-256](../README.md#install)
 
 이미지와 PDF의 그래프에서 데이터를 추출하고 Excel에서 원본과 곡선을 비교하세요.
 
 **[05a · 첫 점 찍기](#first)** · [자동 내보내기](#guide) · [Excel, TXT, DAT](#export)
 
-작업을 저장하고 PlotPicker를 종료하세요. EXE 파일을 바로 실행하거나 ZIP 압축을 모두 푼 후 설치하세요. 0.5.0에서 F1을 누르면 중국어 간체 설명서가 열립니다. 한국어 설명서는 이 페이지에서 확인하세요.
+작업을 저장하고 PlotPicker를 종료하세요. EXE 파일을 바로 실행하거나 ZIP 압축을 모두 푼 후 설치하세요. 설치 시 Windows 표시 언어가 기본으로 선택됩니다. F1을 누르면 현재 화면 언어로 도움말이 열립니다.
 
 [그래프를 좌표표로 바꾸는 순서](#intro) · [언어 변경과 빠른 도움말](#language) · [작업 공간에서 Excel로 자동 내보내기](#guide) · [기울어진 사진 보정과 여러 장 저장](#photos) · [이미지 인식 허용 오차 설정](#recognition-precision) · [같은 시험의 여러 그래프에서 겹친 점 찾기](#overlap) · [그래프 유형별 판독과 열 지도 복원](#graphs) · [세로 막대, 가로 막대와 꺾은선 혼합 차트](#bars) · [최근 인식 결과 검토와 작업 복구](#review) · [PDF, Word, WPS 및 이미지에서 그래프 일괄 추출](#document-batch) · [작업 파일과 프로젝트 라이브러리](#library) · [도우미의 모델 설정과 전송 범위](#assistant) · [WorkBuddy, Codex와 PowerShell 연결](#automation) · [전체 그림과 양쪽 Y축 확인](#whole) · [날짜별 관측값, 응력 눈금과 가려진 기호](#readings) · [05a에서 첫 번째 시험점 읽기](#first) · [곡선 전체를 따라가며 분기와 공백 검토](#journey) · [이미지 인식 보조와 로컬 비전 모델](#vision) · [곡선 빠른 추출과 PDF 페이지 선택](#literature) · [이미지 및 벡터 파일 가져오기와 프로젝트 전환](#files)
 
@@ -34,7 +34,7 @@ PlotPicker는 평면 그래프에 표시된 점과 곡선을 읽어 좌표표를
 
 설정 → 언어 → 한국어 · 도움말 → 빠른 도움말
 
-작업을 저장하고 PlotPicker를 종료하세요. EXE 파일을 바로 실행하거나 ZIP 압축을 모두 푼 후 설치하세요. 0.5.0에서 F1을 누르면 중국어 간체 설명서가 열립니다. 한국어 설명서는 이 페이지에서 확인하세요.
+설치 시 Windows 표시 언어가 기본으로 선택됩니다. F1을 누르면 현재 화면 언어로 도움말이 열립니다.
 
 <a name="guide"></a>
 
