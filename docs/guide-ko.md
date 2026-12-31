@@ -1,8 +1,8 @@
-# PlotPicker 0.7.0 · 사용 설명서
+# PlotPicker 0.8.0 · 사용 설명서
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · **한국어** · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [다운로드 · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.7.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [다운로드 · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) · [SHA-256](../README.md#install)
 
 이미지와 PDF의 그래프에서 데이터를 추출하고 Excel에서 원본과 곡선을 비교하세요.
 

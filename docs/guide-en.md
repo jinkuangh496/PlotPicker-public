@@ -1,4 +1,4 @@
-# PlotPicker 0.7.0 user guide
+# PlotPicker 0.8.0 user guide
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · **English** · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 

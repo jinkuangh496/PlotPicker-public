@@ -1,8 +1,8 @@
-# PlotPicker 0.7.0 · Manuel
+# PlotPicker 0.8.0 · Manuel
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · **Français** · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [Télécharger · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.7.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Télécharger · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) · [SHA-256](../README.md#install)
 
 Extrayez les données des graphiques d’images ou de PDF et comparez les courbes à l’original dans Excel.
 
