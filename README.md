@@ -1,21 +1,21 @@
-# PlotPicker 0.8.0
+# PlotPicker 0.9.0
 
 [简体中文](docs/guide-zh-CN.md) · [繁體中文](docs/guide-zh-TW.md) · [English](docs/guide-en.md) · [日本語](docs/guide-ja.md) · [한국어](docs/guide-ko.md) · [Deutsch](docs/guide-de.md) · [Français](docs/guide-fr.md) · [Español](docs/guide-es.md) · [Português (Brasil)](docs/guide-pt-BR.md) · [Русский](docs/guide-ru.md)
 
-**Windows x64** · [EXE / ZIP](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) · [SHA-256](#install) · [视频教程（60 集）](#video-tutorials) · [第一次取点](#first-point) · [命令行示例](#cli)
+**Windows x64** · [EXE / ZIP](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) · [SHA-256](#install) · [视频教程（60 集）](#video-tutorials) · [第一次取点](#first-point) · [命令行示例](#cli)
 
 | Language | PlotPicker | 05a → Excel |
 | --- | --- | --- |
-| **[简体中文](docs/guide-zh-CN.md)** | 从图片或 PDF 读取数据，在 Excel 里核对原图和曲线。 [下载](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [第一次取点](docs/guide-zh-CN.md#first) · [一键识图导出](docs/guide-zh-CN.md#guide) |
-| **[繁體中文](docs/guide-zh-TW.md)** | 從圖片或 PDF 擷取圖表資料，在 Excel 中對照原圖與曲線。 [下載](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [第一次取點](docs/guide-zh-TW.md#first) · [一鍵辨識匯出](docs/guide-zh-TW.md#guide) |
-| **[English](docs/guide-en.md)** | Digitize charts in images and PDFs. Compare the extracted curves with the original in Excel. [Download](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [Pick your first point](docs/guide-en.md#first) · [Auto export](docs/guide-en.md#guide) |
-| **[日本語](docs/guide-ja.md)** | 画像や PDF のグラフを数値化し、Excel で元の図と曲線を照合できます。 [ダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [最初の 1 点を読む](docs/guide-ja.md#first) · [自動出力](docs/guide-ja.md#guide) |
-| **[한국어](docs/guide-ko.md)** | 이미지와 PDF의 그래프에서 데이터를 추출하고 Excel에서 원본과 곡선을 비교하세요. [다운로드](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [첫 점 찍기](docs/guide-ko.md#first) · [자동 내보내기](docs/guide-ko.md#guide) |
-| **[Deutsch](docs/guide-de.md)** | Lesen Sie Werte aus Diagrammen in Bildern und PDFs ab. Vergleichen Sie die Kurven in Excel mit dem Original. [Herunterladen](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [Ersten Punkt bestimmen](docs/guide-de.md#first) · [Autoexport](docs/guide-de.md#guide) |
-| **[Français](docs/guide-fr.md)** | Extrayez les données des graphiques d’images ou de PDF et comparez les courbes à l’original dans Excel. [Télécharger](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [Relever un premier point](docs/guide-fr.md#first) · [Export automatique](docs/guide-fr.md#guide) |
-| **[Español](docs/guide-es.md)** | Extraiga datos de gráficos en imágenes y PDF. Compare las curvas con el original en Excel. [Descargar](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [Marcar el primer punto](docs/guide-es.md#first) · [Exportación automática](docs/guide-es.md#guide) |
-| **[Português (Brasil)](docs/guide-pt-BR.md)** | Extraia dados de gráficos em imagens e PDFs e compare as curvas com o original no Excel. [Baixar](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [Marcar o primeiro ponto](docs/guide-pt-BR.md#first) · [Exportação automática](docs/guide-pt-BR.md#guide) |
-| **[Русский](docs/guide-ru.md)** | Получите данные графиков из изображений и PDF. Сравните кривые с оригиналом в Excel. [Скачать](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0) | [Снять первую точку](docs/guide-ru.md#first) · [Автоэкспорт](docs/guide-ru.md#guide) |
+| **[简体中文](docs/guide-zh-CN.md)** | 从图片或 PDF 读取数据，在 Excel 里核对原图和曲线。 [下载](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [第一次取点](docs/guide-zh-CN.md#first) · [一键识图导出](docs/guide-zh-CN.md#guide) |
+| **[繁體中文](docs/guide-zh-TW.md)** | 從圖片或 PDF 擷取圖表資料，在 Excel 中對照原圖與曲線。 [下載](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [第一次取點](docs/guide-zh-TW.md#first) · [一鍵辨識匯出](docs/guide-zh-TW.md#guide) |
+| **[English](docs/guide-en.md)** | Digitize charts in images and PDFs. Compare the extracted curves with the original in Excel. [Download](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [Pick your first point](docs/guide-en.md#first) · [Auto export](docs/guide-en.md#guide) |
+| **[日本語](docs/guide-ja.md)** | 画像や PDF のグラフを数値化し、Excel で元の図と曲線を照合できます。 [ダウンロード](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [最初の 1 点を読む](docs/guide-ja.md#first) · [自動出力](docs/guide-ja.md#guide) |
+| **[한국어](docs/guide-ko.md)** | 이미지와 PDF의 그래프에서 데이터를 추출하고 Excel에서 원본과 곡선을 비교하세요. [다운로드](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [첫 점 찍기](docs/guide-ko.md#first) · [자동 내보내기](docs/guide-ko.md#guide) |
+| **[Deutsch](docs/guide-de.md)** | Lesen Sie Werte aus Diagrammen in Bildern und PDFs ab. Vergleichen Sie die Kurven in Excel mit dem Original. [Herunterladen](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [Ersten Punkt bestimmen](docs/guide-de.md#first) · [Autoexport](docs/guide-de.md#guide) |
+| **[Français](docs/guide-fr.md)** | Extrayez les données des graphiques d’images ou de PDF et comparez les courbes à l’original dans Excel. [Télécharger](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [Relever un premier point](docs/guide-fr.md#first) · [Export automatique](docs/guide-fr.md#guide) |
+| **[Español](docs/guide-es.md)** | Extraiga datos de gráficos en imágenes y PDF. Compare las curvas con el original en Excel. [Descargar](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [Marcar el primer punto](docs/guide-es.md#first) · [Exportación automática](docs/guide-es.md#guide) |
+| **[Português (Brasil)](docs/guide-pt-BR.md)** | Extraia dados de gráficos em imagens e PDFs e compare as curvas com o original no Excel. [Baixar](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [Marcar o primeiro ponto](docs/guide-pt-BR.md#first) · [Exportação automática](docs/guide-pt-BR.md#guide) |
+| **[Русский](docs/guide-ru.md)** | Получите данные графиков из изображений и PDF. Сравните кривые с оригиналом в Excel. [Скачать](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) | [Снять первую точку](docs/guide-ru.md#first) · [Автоэкспорт](docs/guide-ru.md#guide) |
 
 **Excel · Python**　[热图复原](docs/guide-zh-CN.md#redraw) · [Heatmap reconstruction](docs/guide-en.md#redraw) · [ヒートマップの再現](docs/guide-ja.md#redraw)
 
@@ -37,13 +37,13 @@ Select the interface language under **设置 → 语言 / Language**. Setup sugg
 - **复核和导出**　手工标定与编辑看 PP-013 至 032，导出已有点位看 PP-038，预测曲线取样看 PP-042 至 046，识别表编辑看 PP-047 至 051。
 - **多图和矢量图**　PP-052 至 056 演示 05a 的图例配对与疑点复核。PP-057 至 060 用默认库的沉降图练习区分同色符号、折线节点和日期读数。
 
-新课使用 PlotPicker 0.5.0，另保留 15 集早期课程。早期画面中的「原图识别」在 0.8.0 中对应「一键识图导出」。
+新课使用 PlotPicker 0.5.0，另保留 15 集早期课程。早期画面中的「原图识别」在 0.9.0 中对应「一键识图导出」。
 
 ## 按你的任务选择入口
 
 | 我想做什么 | 从哪里开始 | 如何判断成功 |
 | --- | --- | --- |
-| 一张图直接出表 | Ctrl+I 导入 → [一键识图导出](docs/guide-zh-CN.md#guide) | 在输出目录打开工作簿，先看“识图摘要”和各页“读数” |
+| 一张图直接出表 | 首页选图、拖入或粘贴 → [一键识图导出](docs/guide-zh-CN.md#guide) | 在输出目录打开工作簿，先看“识图摘要”和各页“读数” |
 | 复制同工况的 X、Y | [设置 → Excel 导出列](docs/guide-zh-CN.md#export) | “读数 1”每个系列独占一对坐标列，按需增加像素、方法和提示 |
 | 读柱形图和混合图 | [按类别核对柱端和折线](docs/guide-zh-CN.md#bars) | 逐项检查图上标注、读数空格及百分比右轴 |
 | 查看色场或重画热图 | [设置 → Excel 特殊图形复原](docs/guide-zh-CN.md#redraw) | 切换高清图片或单元格像素，复制“Python 复原 1”中的脚本 |
@@ -60,30 +60,32 @@ Select the interface language under **设置 → 语言 / Language**. Setup sugg
 
 ## 下载、安装和升级
 
-**[查看 PlotPicker 0.8.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.8.0)**
+**[查看 PlotPicker 0.9.0 正式发行页](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0)**
 
-适用于 **Windows x64**。下列两个附件任选一个即可，安装时无需联网、另装 Python 或下载组件。
+适用于 **Windows 10 / 11 x64**。请在发行页的 Assets 中下载独立 EXE 或完整 ZIP。安装无需另装 Python。ZIP 内的安装程序与独立 EXE 完全相同，另附中文校验说明。请完整解压后再安装。
 
-- **完整离线 ZIP** 内含安装程序和中文校验说明，适合留存或转交。请先完整解压。
-- **独立 EXE** 可直接安装，与 ZIP 内的安装程序逐字节相同。
+Qt 对应源码 ZIP 供需要自行构建或替换 Qt 组件的用户下载，含官方 Qt、PySide6 6.12.1 开源模块及构建与替换说明。PlotPicker 的专有应用源码不在其中。 GitHub 自动生成的 Source code 归档只含公开说明，安装时无需下载。
 
-在发布页的 Assets 区下载。GitHub 自动生成的 Source code 压缩包只包含本仓库的公开说明，不能安装软件。
-
-| 下载 | 字节数 | SHA-256 |
+| 附件 | 字节数 | SHA-256 |
 | --- | ---: | --- |
-| [PlotPicker-0.8.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.8.0/PlotPicker-0.8.0-Full-x64.zip) | 205089772 | `25b9e8bf44db5c2b39e099e40b4ace0ad97d2707ad1c583ccb6c3bd6e4db9de7` |
-| [PlotPicker-0.8.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.8.0/PlotPicker-0.8.0-Setup-x64.exe) | 205088627 | `8659b2a6d4f84674d3c8c3104a8d39a6f103a84a2bb93c2c4277245b937a77c5` |
+| [PlotPicker-0.9.0-Setup-x64.exe](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.9.0/PlotPicker-0.9.0-Setup-x64.exe) | 290411197 | `08a62476cdf233cd37178ec21e83459e73821bcc068b00a25586c1abf0788262` |
+| [PlotPicker-0.9.0-Full-x64.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.9.0/PlotPicker-0.9.0-Full-x64.zip) | 290412519 | `adc2aa38eab62c8440d1fab4bee10c4d64c2778ddfa616ccb789a2b71ef7de28` |
+| [PlotPicker-0.9.0-Qt-Sources.zip](https://github.com/jinkuangh496/PlotPicker-public/releases/download/v0.9.0/PlotPicker-0.9.0-Qt-Sources.zip) | 86712398 | `b67164d4e6a5a2eb895f9897ab724bff6d730eb7b11d7e51ad1b988f588c34ec` |
 
-## 0.8.0 更新内容
+## 0.9.0 更新内容
 
-- 改进沉降监测图的日期轴、图例和曲线识别，优化位图中心线定位及断线处理。
-- 改进 SVG 等矢量图的取数，区分空心与实心标记，优化重叠标记、细线和多列图例的识别。
-- 更新中文离线帮助。请对照原图核查密集标记、遮挡、断点和坐标单位，确认后再使用导出数据。
-- 请保存工程并退出旧版后安装。
+- 新版采用 QT880 界面。打开、拖入或粘贴图片后可直接识图导出 Excel，需要调整时再进入工作台修正。
+- 改进对数轴、反向轴、虚线趋势、多系列曲线及密集标记的识别。重叠、遮挡、轴标题和单位仍请对照原图核实。
+- 更新离线帮助，增加五组自制练习、参考工作簿和重绘对照。
+- 安装前请保存工程并退出旧版。请在 Windows 10 或 11 的 64 位环境使用。
+
+### 先识图，必要时再修正
+
+拖入或粘贴图片，也可在首页直接点“一键识图导出”选图。点“打开 Excel”检查图表、读数及原图。需要修改时点“在工作台修正”，按 Ctrl+E 导出修正结果。再次识别将重新读取原图。
 
 ### 从工作台核对三端操作
 
-启动一个工作台。在内置智能助手中输入“帮我点一下当前的阶段引导，转到它推荐的位置”，核对操作计划和实际跳转。也可以在安装目录打开 PowerShell，运行 `.\plotpicker.cmd ui audit` 检查控件登记，再用 `.\plotpicker.cmd ui state` 查看当前阶段和点数。MCP 客户端可连接同一工作台。处理文档时请等待任务结束，打开实际输出文件检查结果。
+在首页点“手动修正”进入工作台。在内置智能助手中输入“帮我点一下当前的阶段引导，转到它推荐的位置”，核对操作计划和实际跳转。也可以在安装目录打开 PowerShell，运行 `.\plotpicker.cmd ui audit` 检查控件登记，再用 `.\plotpicker.cmd ui state` 查看当前阶段和点数。MCP 客户端可连接同一工作台。处理文档时请等待任务结束，打开实际输出文件检查结果。
 
 ### 选择 PDF 入口
 
@@ -96,23 +98,23 @@ Select the interface language under **设置 → 语言 / Language**. Setup sugg
 在下载目录打开 PowerShell，根据实际下载的文件运行对应命令。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.8.0-Full-x64.zip
-Get-FileHash -Algorithm SHA256 .\PlotPicker-0.8.0-Setup-x64.exe
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.9.0-Full-x64.zip
+Get-FileHash -Algorithm SHA256 .\PlotPicker-0.9.0-Setup-x64.exe
 ~~~
 
 比对上表中的完整摘要，大小写不影响结果。若不一致，请停止安装并重新下载。安装程序未附 Windows Authenticode 数字签名。软件内的更新清单使用独立的 Ed25519 签名。
 
-## 安装或升级到 0.8.0
+## 安装或升级到 0.9.0
 
 1. 保存项目和待核稿，退出正在运行的 PlotPicker。首次安装直接运行已核验的 EXE，覆盖升级请保留原安装目录。桌面快捷方式默认勾选，可取消。
 2. 已安装旧版也可以在“帮助 → 关于 PlotPicker”检查更新。核对版本和文件大小后确认下载。程序校验通过后会再次询问是否退出并安装。选择“否”可继续工作。
-3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.8.0。按 F1 打开带图示、练习图和搜索功能的多语言离线帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
+3. 启动后在“帮助 → 关于 PlotPicker”核对版本 0.9.0。按 F1 打开带图示、练习图和搜索功能的多语言离线帮助。30 天试用和激活方法见[授权说明](docs/guide-zh-CN.md#keys)。
 
 安装版启动约 4 秒后在后台检查更新。离线仍可用本机取数功能。下载或校验失败时请保留旧版并稍后重试。
 
 ## 快速出表与导出修订稿
 
-**按原图快速出表**　按 Ctrl+I 导入图片，点击“一键识图导出”。有当前图片时直接识别。若只保留启动时未操作的默认 05a，或已关闭项目，会先弹出选图框。取消选图没有输出。识别在本机执行，无需模型密钥。
+**试试离线练习**　按 F1 打开帮助，解压练习包到可写目录，拖入 P01.png，再点“一键识图导出”。在 Excel 的“读数 1”核对测点，在“重绘图表”与原图交叉检查。该示例实测可读出 16 个测点。曲线的采样行数和测点数可能不同。
 
 工作簿通常保存在原图或项目旁边。粘贴的图片、主动载入的示例等没有原文件路径时，查看用户目录下的 `Documents\PlotPicker`。图片裁剪或压缩后结果可能不同。请按“识图摘要”核对图框、疑点和缺失页。
 
@@ -122,7 +124,7 @@ Get-FileHash -Algorithm SHA256 .\PlotPicker-0.8.0-Setup-x64.exe
 
 ## 从 05a 的一个红圈读到 Excel
 
-1. 在示例列表选 **05a 应力应变**，点击“载入示例”。选“框选”，沿左上子图黑框中心线从左上拖到右下，排除数字、轴标题和图框外的空白。
+1. 进入“手动修正”，在示例列表选 **05a 应力应变**，点击“载入示例”。选“框选”，沿左上子图黑框中心线从左上拖到右下，排除数字、轴标题和图框外的空白。
 2. 在“标定”页保留原图像素框，横轴 εₐ 设为线性、左 0 右 12、单位 %。纵轴 q 设为线性、下 0 上 150、单位 kPa。
 3. 点击“手动取点”，把鼠标悬停在图框中心。底部应约为 X=6、Y=75。若方向不符，先检查 Y1 和 Y2。
 4. 选择“VC 试验”，放大到横轴 6 略右，点空心红圈中心。应接近 **6.2%、135 kPa**。若 Y 接近 132，可能点中了下方实线，按 Ctrl+Z 重试。
@@ -159,7 +161,7 @@ Get-FileHash -Algorithm SHA256 .\PlotPicker-0.8.0-Setup-x64.exe
 .\plotpicker.cmd ui describe
 ~~~
 
-**从练习图提取曲线**　下列命令在临时目录中创建一个新文件夹，生成 Excel 工作簿、可复核的工程和批量取图清单。本版实测处理整张 05 原图得到 1 份工作簿，共有 1,629 个候选点，含沿线采样点。请对照原图核实测点和坐标。
+**从练习图提取曲线**　下列命令在临时目录中创建一个新文件夹，生成 Excel 工作簿、可复核的工程和批量取图清单。请对照原图核实测点和坐标。
 
 ~~~powershell
 $out = Join-Path $env:TEMP ("PlotPicker-" + [guid]::NewGuid())
