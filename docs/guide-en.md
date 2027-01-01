@@ -1,4 +1,6 @@
-# PlotPicker 0.8.0 user guide
+# PlotPicker 0.9.0 user guide
+
+> In 0.9.0, drop a chart on the start screen and export it to Excel. To correct the result, open it in the workbench and press Ctrl+E after editing. Running recognition again reads the original image. Press F1 for examples.
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · **English** · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
