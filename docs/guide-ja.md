@@ -1,6 +1,6 @@
-# PlotPicker 0.9.0 日本語操作ガイド
+# PlotPicker 1.0.0 日本語操作ガイド
 
-> 0.9.0 では最初の画面に画像をドロップして Excel に出力できます。修正する場合はワークベンチで編集し、Ctrl+E で出力してください。F1 で練習例を確認できます。
+> 1.0.0 では画像を貼り付けるかドラッグし、認識を実行します。原図と重ねて系列を確認し、必要なら手動で修正してからデータを出力します。旧版の認識と出力は別の操作になりました。一括処理は自動出力です。ヘルプは F1 です。
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · **日本語** · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 

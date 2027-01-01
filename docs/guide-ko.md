@@ -1,10 +1,10 @@
-# PlotPicker 0.9.0 · 사용 설명서
+# PlotPicker 1.0.0 · 사용 설명서
 
-> 0.9.0에서는 첫 화면에 그래프를 끌어 놓고 Excel로 내보내세요. 필요한 경우 작업대에서 수정한 다음 Ctrl+E로 내보내세요. F1을 누르면 예제를 확인할 수 있습니다.
+> 1.0.0에서는 이미지를 붙여 넣거나 끌어온 뒤 인식을 실행하세요. 원본과 비교하여 필요한 부분만 수정하고 데이터를 내보내세요. 이전 버전과 달리 인식과 내보내기는 별도 단계입니다. 일괄 작업은 자동으로 내보냅니다. 도움말은 F1입니다.
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · **한국어** · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [다운로드 · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [다운로드 · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v1.0.0) · [SHA-256](../README.md#install)
 
 이미지와 PDF의 그래프에서 데이터를 추출하고 Excel에서 원본과 곡선을 비교하세요.
 

@@ -1,10 +1,10 @@
-# PlotPicker 0.9.0 · Manuel
+# PlotPicker 1.0.0 · Manuel
 
-> Dans la version 0.9.0, déposez le graphique sur l’écran d’accueil et exportez-le vers Excel. Vérifiez les données dans l’espace de travail et exportez vos corrections avec Ctrl+E. F1 ouvre les exercices.
+> En version 1.0.0, déposez une image et lancez la reconnaissance. Comparez les séries avec l’original, corrigez si nécessaire puis exportez les données. La reconnaissance et l’export sont désormais séparés. Les lots sont exportés automatiquement. F1 ouvre l’aide.
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · **Français** · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [Télécharger · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Télécharger · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v1.0.0) · [SHA-256](../README.md#install)
 
 Extrayez les données des graphiques d’images ou de PDF et comparez les courbes à l’original dans Excel.
 

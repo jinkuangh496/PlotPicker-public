@@ -1,10 +1,10 @@
-# PlotPicker 0.9.0 · Руководство
+# PlotPicker 1.0.0 · Руководство
 
-> В версии 0.9.0 перетащите график на начальный экран и экспортируйте данные в Excel. При необходимости исправьте результат в рабочей области и нажмите Ctrl+E для экспорта. Нажмите F1, чтобы открыть примеры.
+> В версии 1.0.0 перетащите изображение и запустите распознавание. Сравните ряды с оригиналом, при необходимости исправьте их и экспортируйте данные. Прежняя общая команда теперь выполняется в два этапа. Пакетная обработка экспортирует данные автоматически. Для справки нажмите F1.
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · **Русский**
 
-[PlotPicker](../README.md) · [Скачать · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Скачать · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v1.0.0) · [SHA-256](../README.md#install)
 
 Получите данные графиков из изображений и PDF. Сравните кривые с оригиналом в Excel.
 

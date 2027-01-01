@@ -1,10 +1,10 @@
-# PlotPicker 0.9.0 · Handbuch
+# PlotPicker 1.0.0 · Handbuch
 
-> In 0.9.0 können Sie ein Diagramm auf den Startbildschirm ziehen und nach Excel exportieren. Bearbeiten Sie das Ergebnis im Arbeitsbereich und exportieren Sie Korrekturen mit Ctrl+E. F1 öffnet die Übungen.
+> In 1.0.0 ziehen Sie ein Bild ins Fenster und starten die Erkennung. Prüfen Sie die Datenreihen am Original, korrigieren Sie bei Bedarf und exportieren Sie die Daten. Die frühere kombinierte Aktion erfolgt jetzt in zwei Schritten. Stapelaufträge exportieren automatisch. F1 öffnet die Hilfe.
 
 [简体中文](guide-zh-CN.md) · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · **Deutsch** · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
 
-[PlotPicker](../README.md) · [Herunterladen · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v0.9.0) · [SHA-256](../README.md#install)
+[PlotPicker](../README.md) · [Herunterladen · Windows x64](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v1.0.0) · [SHA-256](../README.md#install)
 
 Lesen Sie Werte aus Diagrammen in Bildern und PDFs ab. Vergleichen Sie die Kurven in Excel mit dem Original.
 
