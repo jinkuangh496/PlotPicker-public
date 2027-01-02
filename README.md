@@ -1,5 +1,35 @@
 # PlotPicker 1.0.0
 
+**从论文和截图里提取曲线、散点和图表数据，导出到 Excel。**
+
+[下载 Windows 版](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v1.0.0) · [看图学取数](docs/walkthrough.md) · [详细手册](docs/guide-zh-CN.md) · [下载 Word 说明书](https://github.com/jinkuangh496/PlotPicker-public/raw/refs/heads/main/docs/PlotPicker-1.0-Manual.docx)
+
+![识别点线叠加](docs/screens/overlay.png)
+
+这张应力应变图里，试验点和预测线挤在一起。点 **一键识图** 后，彩色点线直接叠在原图上。右侧显示本次识别出 **339 个点**，其中 **42 个疑点** 值得复核。按 **V** 随时对照原图，满意就导出。
+
+## 从原图到可编辑的结果
+
+| 同一张图里的三个子图 | 识别后逐图查看点线 |
+|:---:|:---:|
+| ![多子图原图](docs/screens/panels.png) | ![多子图识别结果](docs/screens/linked.png) |
+
+多幅子图共用一个变量时，可以选主图和配图，按公共轴与工况配读。导出前检查各条曲线是否对应同一组试验。
+
+| 图片里的流程图 | Excel 中重绘的节点与连线 |
+|:---:|:---:|
+| ![流程图原图](docs/screens/flow.png) | ![Excel重绘流程图](docs/screens/excel.png) |
+
+流程图也能在工作簿里重绘。请对照原图检查文字、分支与箭头方向。下方截图可点击放大。
+
+| 轴值不对？重新指定四个已知刻度 | 个别点偏了？选中修改，支持撤销 |
+|:---:|:---:|
+| ![坐标标定](docs/screens/calibration.png) | ![更新单点](docs/screens/edit.png) |
+
+**想先试一张图？** 启动后选择首页的「XY · 应力应变」，无需准备文件。也可以粘贴截图或直接拖入图片。处理整篇文献时，使用「批量取图」自动找图、识别并导出。
+
+[浏览 25 张实机截图，跟着操作](docs/walkthrough.md) · [查阅批量处理、配读与工程管理](docs/guide-zh-CN.md)
+
 [简体中文](docs/guide-zh-CN.md) · [繁體中文](docs/guide-zh-TW.md) · [English](docs/guide-en.md) · [日本語](docs/guide-ja.md) · [한국어](docs/guide-ko.md) · [Deutsch](docs/guide-de.md) · [Français](docs/guide-fr.md) · [Español](docs/guide-es.md) · [Português (Brasil)](docs/guide-pt-BR.md) · [Русский](docs/guide-ru.md)
 
 **Windows x64** · [EXE / ZIP](https://github.com/jinkuangh496/PlotPicker-public/releases/tag/v1.0.0) · [SHA-256](#install) · [第一次取点](#first-point) · [命令行示例](#cli)
@@ -8,7 +38,7 @@
 
 Select the interface language under **设置 → 语言 / Language**. Setup suggests your Windows display language. Upgrades preserve your preference. F1 opens offline help in the current interface language.
 
-**从图片和文档中的图表读取数据，在 Excel 对照原图和复原图。** 已确认的点线数据还可导出为 TXT 或 DAT。
+已确认的点线数据还可导出为 TXT 或 DAT。
 
 <a name="install"></a>
 ## 下载与安装

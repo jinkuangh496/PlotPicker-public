@@ -1,5 +1,7 @@
 # PlotPicker 1.0.0 中文使用手册
 
+[图解操作与 25 张截图](walkthrough.md) · [下载 Word 说明书](https://github.com/jinkuangh496/PlotPicker-public/raw/refs/heads/main/docs/PlotPicker-1.0-Manual.docx) · [返回首页](../README.md)
+
 > 1.0.0 单图操作已更新。选图、粘贴或拖入图片，点“一键识图”。按“只看原图”反复核对点线，也可以按系列查看。满意后点“导出数据”，需要调整时进入“手工修正”。旧版章节中合并识图与导出的操作请按此流程执行。批量取图仍自动导出。按 F1 查看随附手册。
 
 **简体中文** · [繁體中文](guide-zh-TW.md) · [English](guide-en.md) · [日本語](guide-ja.md) · [한국어](guide-ko.md) · [Deutsch](guide-de.md) · [Français](guide-fr.md) · [Español](guide-es.md) · [Português (Brasil)](guide-pt-BR.md) · [Русский](guide-ru.md)
